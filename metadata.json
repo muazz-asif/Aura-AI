@@ -1,0 +1,6 @@
+{
+  "name": "ZAYVAR — Futuristic 3D Fashion Storefront",
+  "description": "Contemporary Pakistani 3D fashion e-commerce experience featuring interactive 3D garment inspection, office wear, streetwear, and everyday luxury apparel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
